@@ -1,3 +1,39 @@
+# Amirlan Akhmetzhan — Developer Portfolio
+
+**Information Systems Student | Web Developer**  
+Kazakh-British Technical University (KBTU) · Almaty, Kazakhstan
+
+I build responsive web applications and business website prototypes, with an interest in maintainable software, testing and AI-assisted development. Open to internships and junior developer roles.
+
+## Selected projects
+
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [Shopster](https://github.com/damilushka2007-cpu/shopster-almaty-02) | E-commerce storefront with demo checkout and optional WhatsApp handoff; no real payment processing | Next.js, React, TypeScript, Tailwind CSS |
+| [303 Detailing](https://github.com/damilushka2007-cpu/303) | Mobile-first automotive services website with gallery, validated booking handoff and documented tests | HTML, CSS, JavaScript, Node.js |
+
+## This portfolio
+
+A personal portfolio built using the DevFest Almaty '26 workshop template. Content lives in `site/content.json`; Node.js tooling builds static pages for GitHub Pages.
+
+```sh
+node tools/build.mjs
+node tools/preview.mjs
+```
+
+For local browser and accessibility checks, run `node tools/check.mjs` with Node 22+ and Chrome.
+
+## Connect
+
+- [GitHub profile](https://github.com/damilushka2007-cpu)
+- Contact information is available on the portfolio site.
+
+## Workshop reference
+
+The original template documentation is preserved below for setup, deployment and maintenance.
+
+---
+
 # Portfolio template, 90-minute version
 
 Your own portfolio site, built with AI agents and published on GitHub Pages. The workshop guide walks you through every step; this page is the short version.
