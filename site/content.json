@@ -2,12 +2,12 @@
   "$schema": "./content.schema.json",
   "language": "en",
   "name": "Amirlan Akhmetzhan",
-  "headline": "Information Systems Student & Aspiring Software Engineer",
+  "headline": "Information Systems Student | Web Developer",
   "photo": {
     "src": "assets/photo.webp",
     "alt": "Portrait of Amirlan Akhmetzhan"
   },
-  "pitch": "I build nice websites and applications, focusing on clean architecture and modern web engineering.",
+  "pitch": "I build responsive web applications and business websites, with a focus on usable interfaces, maintainable code and software testing.",
   "availability": {
     "text": "Open for internships and junior developer roles.",
     "actionLabel": "Write to me",
@@ -19,17 +19,32 @@
     "timeZone": "Asia/Almaty"
   },
   "languages": [
-    { "name": "Kazakh", "level": "native" },
-    { "name": "Russian", "level": "native" },
-    { "name": "English", "level": "B2" }
+    {
+      "name": "Kazakh",
+      "level": "native"
+    },
+    {
+      "name": "Russian",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "B2"
+    }
   ],
   "bio": [
-    "I am a second-year Information Systems student at Kazakh-British Technical University (KBTU) with a passion for web engineering and software development that began back in school.",
-    "I enjoy taking courses to expand my skillset and building my own digital products with modern web technologies, clean code, and solid algorithmic fundamentals."
+    "I am a second-year Information Systems student at Kazakh-British Technical University (KBTU) in Almaty, Kazakhstan. I am interested in software engineering and modern web development.",
+    "My projects explore e-commerce, service-business websites and AI-assisted development. I aim to turn practical requirements into usable interfaces, testable code and clearly documented solutions. I am open to internships and junior developer roles."
   ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/damilushka2007-cpu" },
-    { "label": "Email", "url": "mailto:Damilushka2007@gmail.com" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/damilushka2007-cpu"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:Damilushka2007@gmail.com"
+    }
   ],
   "cv": {
     "education": [
@@ -41,13 +56,15 @@
     ],
     "skills": [
       "JavaScript",
+      "TypeScript (project experience)",
+      "React & Next.js (project experience)",
       "HTML5 & CSS3",
+      "Tailwind CSS",
       "Responsive UI",
       "REST APIs",
       "SQL & Databases",
       "OOP",
       "Git & GitHub",
-      "Problem Solving",
       "Software Testing & Debugging",
       "Team Collaboration"
     ]
@@ -68,6 +85,38 @@
           "title": "AI-Native Web Development, Hands-On"
         }
       ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Shopster — E-commerce Storefront",
+      "description": "A web storefront prototype with a demo checkout and optional WhatsApp handoff. It does not process real payments or orders.",
+      "github": "https://github.com/damilushka2007-cpu/shopster-almaty-02",
+      "problem": "Explore a digital storefront and customer checkout experience for a retail business.",
+      "outcome": "The project README records a successful production build and TypeScript check.",
+      "stack": "Next.js, React, TypeScript, Tailwind CSS"
+    },
+    {
+      "title": "303 Detailing — Automotive Service Website",
+      "description": "A mobile-first website with service pages, photo gallery, contact page and validated WhatsApp booking handoff.",
+      "github": "https://github.com/damilushka2007-cpu/303",
+      "problem": "Make automotive service information and booking requests accessible from mobile and desktop.",
+      "outcome": "Repository documentation reports 13 passing tests and browser checks at six viewport widths. Production deployment remains unverified.",
+      "stack": "HTML, CSS, JavaScript, Node.js"
+    }
+  ],
+  "highlights": [
+    {
+      "text": "E-commerce storefront prototype",
+      "url": "https://github.com/damilushka2007-cpu/shopster-almaty-02"
+    },
+    {
+      "text": "Responsive service website with documented testing",
+      "url": "https://github.com/damilushka2007-cpu/303"
+    },
+    {
+      "text": "Personal portfolio source and build tooling",
+      "url": "https://github.com/damilushka2007-cpu/Amirlan"
     }
   ]
 }
